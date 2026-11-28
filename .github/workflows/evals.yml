@@ -43,7 +43,7 @@ jobs:
           EVALS_REPO: ${{ vars.EVALS_REPO }}
           EVALS_REPO_TOKEN: ${{ secrets.EVALS_REPO_TOKEN }}
         run: git clone --depth 1 "https://x-access-token:${EVALS_REPO_TOKEN}@github.com/${EVALS_REPO}.git" services/api/evals/data
-      - uses: astral-sh/setup-uv@07a047e608db84b3d8c06cd9a7c7dcc9c355c18e # v10.3.2
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         if: steps.suite.outputs.ready == 'true'
         with:
           enable-cache: true
