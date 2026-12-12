@@ -3,7 +3,7 @@
 #   docker build -f apps/web/Dockerfile --build-arg APP_COMMIT=$(git rev-parse HEAD) .
 
 # Named in a FROM line, not an ARG, so Dependabot can see it and propose updates.
-FROM node:26.12.1-trixie-slim@sha256:36793bcbb160a6a16cede1e62b93f84e26b78a972a8a4c0b879c1c12f22761ec AS base
+FROM node:26.14.0-trixie-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS base
 
 FROM base AS build
 ENV NEXT_TELEMETRY_DISABLED=1
