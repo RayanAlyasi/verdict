@@ -6,7 +6,7 @@
 
 # Named in the FROM line, not an ARG, so Dependabot can see it and propose updates. Previews run
 # this base image without WAL-G (config/deploy.api.preview-*.yml); keep their digest in step.
-FROM pgvector/pgvector:0.8.7-pg18-trixie@sha256:9d9c930220cb9bf2f956d10a8f909cf9973d9672ca0278aef2c1e6facccad2e0
+FROM pgvector/pgvector:1.0.0-pg18-trixie@sha256:63e9cea029fb69c2afb405eadc3e39e40d0619028d7745d203c04fd3352d3f2d
 
 # Root certificates for the storage's HTTPS, curl for the heartbeats, jq for WAL-G's JSON.
 RUN apt-get update \
